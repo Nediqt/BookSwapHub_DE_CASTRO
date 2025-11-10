@@ -1,0 +1,107 @@
+@model BookSwap.DTOs.RegisterViewModel
+@{
+    ViewData["Title"] = "Register";
+    Layout = "_Layout"; 
+}
+
+<!-- Custom CSS for the green theme -->
+<style>
+    /* * Define the primary color (green) to match the user's desired theme.
+     * Assuming the green is a custom color, using a common one here: #28a745 (Bootstrap's success green) 
+     * You may need to update this color code if your theme uses a different shade of green.
+     */
+    .bg-custom-primary {
+        background-color: #28a745; /* Dark Green */
+    }
+    .btn-custom-primary {
+        background-color: #28aa46; /* Slightly brighter green for button */
+        border-color: #28a745;
+        color: white;
+    }
+    .btn-custom-primary:hover {
+        background-color: #1e7e34; /* Darker green on hover */
+        border-color: #1c7430;
+    }
+    /* Adding some specific shadow/border adjustments */
+    .card-rounded-shadow {
+        border-radius: 0.75rem !important; /* Larger rounded corners */
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Soft shadow */
+    }
+</style>
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <!-- Updated class for rounded shadow -->
+            <div class="card card-rounded-shadow border-0">
+                <!-- Updated class for green header -->
+                <div class="card-header bg-custom-primary text-white text-center rounded-top-3">
+                    <h4 class="mb-0">
+                        <i class="fas fa-user-plus me-2"></i> Join BookSwap
+                    </h4>
+                </div>
+                <div class="card-body p-4">
+                    
+                    <form asp-controller="Account" asp-action="Register" method="post" class="needs-validation" novalidate>
+                        
+                        <input name="__RequestVerificationToken" type="hidden" value="@Html.AntiForgeryToken()" />
+
+                        <!-- Full Name Field -->
+                        <div class="mb-3">
+                            <label asp-for="Name" class="form-label font-weight-bold">Full Name</label>
+                            <input asp-for="Name" type="text" class="form-control" required />
+                            <span asp-validation-for="Name" class="text-danger"></span>
+                        </div>
+
+                        <!-- Email Field -->
+                        <div class="mb-3">
+                            <label asp-for="Email" class="form-label font-weight-bold">Email Address</label>
+                            <input asp-for="Email" type="email" class="form-control" required />
+                            <span asp-validation-for="Email" class="text-danger"></span>
+                        </div>
+
+                        <!-- Password Field -->
+                        <div class="mb-3">
+                            <label asp-for="Password" class="form-label font-weight-bold">Password</label>
+                            <input asp-for="Password" type="password" class="form-control" required />
+                            <span asp-validation-for="Password" class="text-danger"></span>
+                            <small class="form-text text-muted">Min 12 characters, including upper/lower case, digit, and symbol.</small>
+                        </div>
+
+                        <!-- Confirm Password Field -->
+                        <div class="mb-3">
+                            <label asp-for="ConfirmPassword" class="form-label font-weight-bold">Confirm Password</label>
+                            <input asp-for="ConfirmPassword" type="password" class="form-control" required />
+                            <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+                        </div>
+                        
+                        <!-- Summary of all model/identity errors -->
+                        <div asp-validation-summary="All" class="text-danger small mb-3"></div>
+
+                        <!-- Submit Button -->
+                        <div class="d-grid gap-2 mt-4">
+                            <button type="submit" class="btn btn-custom-primary btn-lg">
+                                Register Account
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <!-- Already have an account link -->
+                    <div class="mt-4 text-center">
+                        <p class="mb-0">
+                            Already have an account? 
+                            <a asp-controller="Account" asp-action="Login" class="text-decoration-none text-success fw-bold">
+                                Sign in here
+                            </a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <!-- Required for client-side validation to work -->
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

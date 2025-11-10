@@ -1,0 +1,13 @@
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\Infrastracture\bin\Debug\net9.0\Infrastracture.deps.json
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\Infrastracture\bin\Debug\net9.0\Infrastracture.dll
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\Infrastracture\bin\Debug\net9.0\Infrastracture.pdb
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\Infrastracture\obj\Debug\net9.0\Infrastracture.csproj.AssemblyReference.cache
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\Infrastracture\obj\Debug\net9.0\Infrastracture.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\Infrastracture\obj\Debug\net9.0\Infrastracture.AssemblyInfoInputs.cache
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\Infrastracture\obj\Debug\net9.0\Infrastracture.AssemblyInfo.cs
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\Infrastracture\obj\Debug\net9.0\Infrastracture.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\Infrastracture\obj\Debug\net9.0\Infrastracture.sourcelink.json
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\Infrastracture\obj\Debug\net9.0\Infrastracture.dll
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\Infrastracture\obj\Debug\net9.0\refint\Infrastracture.dll
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\Infrastracture\obj\Debug\net9.0\Infrastracture.pdb
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\Infrastracture\obj\Debug\net9.0\ref\Infrastracture.dll

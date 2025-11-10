@@ -1,0 +1,12 @@
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\BookSwap.DTOs\bin\Debug\net9.0\BookSwap.DTOs.deps.json
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\BookSwap.DTOs\bin\Debug\net9.0\BookSwap.DTOs.dll
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\BookSwap.DTOs\bin\Debug\net9.0\BookSwap.DTOs.pdb
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\BookSwap.DTOs\obj\Debug\net9.0\BookSwap.DTOs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\BookSwap.DTOs\obj\Debug\net9.0\BookSwap.DTOs.AssemblyInfoInputs.cache
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\BookSwap.DTOs\obj\Debug\net9.0\BookSwap.DTOs.AssemblyInfo.cs
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\BookSwap.DTOs\obj\Debug\net9.0\BookSwap.DTOs.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\BookSwap.DTOs\obj\Debug\net9.0\BookSwap.DTOs.sourcelink.json
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\BookSwap.DTOs\obj\Debug\net9.0\BookSwap.DTOs.dll
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\BookSwap.DTOs\obj\Debug\net9.0\refint\BookSwap.DTOs.dll
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\BookSwap.DTOs\obj\Debug\net9.0\BookSwap.DTOs.pdb
+C:\Users\Admin\Documents\GitHub\PF_PROJ1_BSIT31A3_ShoeShop_Gachiakuta\BookSwapHub\BookSwap.DTOs\obj\Debug\net9.0\ref\BookSwap.DTOs.dll
